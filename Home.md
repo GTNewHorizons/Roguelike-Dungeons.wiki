@@ -1,4 +1,4 @@
-#Welcome to the minecraft-roguelike wiki!
+#Roguelike Dungeons Wiki
 
 ##Loot Customization
 
