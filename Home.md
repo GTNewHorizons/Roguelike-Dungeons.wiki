@@ -8,3 +8,6 @@ Roguelike Dungeons provides the ability to customise:
 * Block patterns used for walls
 * Rooms
  
+# External resources
+* http://json.org/ Json Reference
+* http://jsonlint.com/ Json Validator
