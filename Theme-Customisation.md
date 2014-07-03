@@ -75,3 +75,65 @@ all other IBlockFactory types can contain other IBlockFactory types, and METABLO
 * STRIPES : Array of striped diagonal pattern
   * "type" : IBlockFactory type
   * "data" : IBlockFactory data
+
+## Example
+
+``` JavaScript
+
+{ 
+	"DungeonConfig" : [
+		{
+			"biomes" : ["Swampland", "Extreme Hills"],
+			"levels" : {
+				"0" : {
+					"rooms" : [
+						{"mode" : "single", "type" : "MESS"},
+						{"mode" : "single", "type" : "SMITH"},
+						{"mode" : "single", "type" : "FIRE"},
+						{"mode" : "single", "type" : "ENIKO"},
+						{"mode" : "random", "type" : "CRYPT", "weight" : 10}
+					],
+					"theme" : {
+						"base" : "BLING",
+						"primary" : {
+							"walls" : {
+								"type" : "STRIPES", "data" : [
+									{"type" : "METABLOCK", "data" : {"id" : 1}},
+									{"type" : "METABLOCK", "data" : {"id" : 3}},
+									{"type" : "METABLOCK", "data" : {"id" : 4}},
+									{"type" : "JUMBLE", "data" : [
+										{"type" : "METABLOCK", "data" : {"id" : 57}},
+										{"type" : "METABLOCK", "data" : {"id" : 19}}
+									]}
+								]
+							},
+							"pillar" : {"type" : "METABLOCK", "data" : {"id" : 56}},
+							"stair" : {"type" : "METABLOCK", "data" : {"id" : 128}}
+						},
+						"segments" : ["JUNGLE", "MOSSYMUSHROOM"],
+						"arch" : "NETHERARCH"
+					}
+				},
+				"1" : {
+					"theme" : {
+						"base" : "JUNGLE"
+					}
+				},
+				"3" : {
+					"theme" : {
+						"base" : "QUARTZ"
+					}
+				},
+				"4" : {
+					"rooms" : [
+					{"mode" : "random", "type" : "CRYPT", "weight" : 10},
+					{"mode" : "random", "type" : "SLIME", "weight" : 5},
+					{"mode" : "random", "type" : "ENIKO", "weight" : 5}					
+					]
+				}
+			}
+		}
+	]
+}
+
+```
