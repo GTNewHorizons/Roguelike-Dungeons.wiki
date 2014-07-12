@@ -3,6 +3,7 @@ This page is for info about the build environment configuration, specifically Gr
 ### Clone to desktop
 
 There's documentation for how to clone to desktop here.
+
 https://help.github.com/articles/set-up-git
 
 So far i've been using the git shell over https. so I type:
