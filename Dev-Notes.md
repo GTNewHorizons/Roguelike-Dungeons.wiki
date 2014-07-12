@@ -1,9 +1,5 @@
 This page is for info about the build environment configuration, specifically Gradle and Eclipse details.
 
-## Setting up workspace
-
-This is the process to get eclipse setup.
-
 ### Clone to desktop
 
 There's documentation for how to clone to desktop here.
