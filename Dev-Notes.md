@@ -12,7 +12,7 @@ So far i've been using the git shell over https. so I type:
 
 You'll wind up with a directory called "minecraft-roguelike" in your current working directory at this point.
 
-## Gradle build
+## Gradle setup
 
 Open a command window in the minecraft-roguelike directory
 
