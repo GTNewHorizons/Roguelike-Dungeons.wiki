@@ -6,8 +6,10 @@ The roguelike.cfg file is auto-generated the first time a chunk is loaded. it co
   * The maximum number of rooms that will spawn in a dungeon
 * spawnFrequency=10
   * A roughly inverse logarithmic scale value. see table below
-* dimension=0
-  * White list of dimensions in which dungeons will spawn
+* dimensionWL=0
+  * White list of dimensions in which dungeons will spawn (All if left blank)
+* dimensionBL=
+  * Black list of dimensions to exclude (None if left blank)
 * preciousBlocks=true
   * If set to false, precious blocks like diamond/gold/lapis blocks will be omitted from dungeon generation. (unless included by a theme)
 * levelScatter=10
