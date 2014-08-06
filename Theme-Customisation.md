@@ -11,7 +11,6 @@
 	
 "levels" : "0", "1", "2", "3", "4"
   * "rooms" : The rooms present in a single level
-  * "theme" : Information about
 
 * "rooms" : Array
   * "mode" : method for choosing
