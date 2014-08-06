@@ -2,6 +2,8 @@ Add customization files to config/roguelike_dungeons/settings/
 
 The "settings" directory is not created automatically, you need to manually add it.
 
+Settings files can be named whatever you like, but order matters when using inheritance.
+
 ## Structure
 * Object
   * "name" : String - required field - can be whatever you want, but make it unique or you'll overwrite previous settings files with the same name.
