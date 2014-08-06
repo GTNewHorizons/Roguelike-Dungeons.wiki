@@ -16,7 +16,7 @@ Files are parsed in alphabetical order. Rename them so that files that inherit a
 
 Spawn criteria is a setting defined in a settings file used to control where a dungeon will spawn.
 
-### Structure
+### Criteria Structure
 
 All fields are optional. Adding no fields will permit the dungeon to spawn anywhere, unless overridden by settings in the global config file.
 
