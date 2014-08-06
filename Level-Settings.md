@@ -33,32 +33,26 @@ All fields are optional
     * "walls" : an IBlockFactory structure
     * "pillar" : an IBlockFactory structure
     * "stair" : must be a METABLOCK type
-
 * IBlockFactory: Provides a block in some abstract way. (Recursive form)
   * "type" : IBlockFactory type
   * "data" : Element containing information about the IBlockFactory
-
 * METABLOCK: - Object - provides a single block,
   * "id" : int
   * "meta" : int - optional
   * "flag" : int - optional
-
 * WEIGHTED : Array of Weighted Random
   * Object
     * "type" : String - IBlockFactory type name
     * "data" : Object - IBlockFactory data
     * "weight" - int
-
 * CHECKERS : Array of exactly two of the following:
   * Object
     * "type" : String IBlockFactory type
     * "data" : Object - IBlockFactory data
-
 * JUMBLE : Array of evenly distributed but random
   * Object
     * "type" : String IBlockFactory type
     * "data" : Object - IBlockFactory data
-
 * STRIPES : Array of striped diagonal pattern
   * Object
     * "type" : String IBlockFactory type
