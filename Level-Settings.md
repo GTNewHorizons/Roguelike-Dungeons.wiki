@@ -4,29 +4,25 @@ All fields are optional
 
 * "numRooms" - int - number of rooms on this level
 * "range" - int - distance the level will spread
-* "rooms":
-  * Array
-    * Object
-      * "mode" : String method for choosing "single" or "random"
-      * "type" : String A Dungeon (room) type
-      * "weight" : int -Only required if mode is "random"-
-* "secrets" : Array of 
-  * Array
-    * Object
-      * "type" String - Dungeon
-      * "num": int - max number of occurrences
-* "theme" : Object containing two BlockSets
+* "rooms": Array
   * Object
+    * "mode" : String method for choosing "single" or "random"
+    * "type" : String A Dungeon (room) type
+    * "weight" : int -Only required if mode is "random"-
+* "secrets" : Array 
+  * Object
+    * "type" String - Dungeon
+    * "num": int - max number of occurrences
+* "theme" : Object - containing two BlockSets
     * "primary" : BlockSet used for background walls
     * "secondary" : BlockSet used for foreground walls
-* "segments": 
-  * Object
-    * "segments":
-      * Array
-        * Object
-          * "type": String - Segment
-          * "weight": int - weight for randomization
-    * "arch" : A segment type used for regular arch ways
+* "segments": Object
+  * "segments":
+    * Array
+      * Object
+        * "type": String - Segment
+        * "weight": int - weight for randomization
+  * "arch" : String - A segment type used for regular arch ways
 * "loot": Object
   * (Coming soon)
 
