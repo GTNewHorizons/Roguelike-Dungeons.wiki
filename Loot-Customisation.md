@@ -1,5 +1,8 @@
 #Loot Customization
 
+All loot categories must be a predefined loot category, any number of them you like. see below.
+"Loot Category": Object - WeightedLoot
+
 ##Loot Categories
 
 * WEAPON: a weapon that spawns in weapon chests (Bows & Swords by default)
@@ -16,23 +19,66 @@
 * MUSIC: A record that spawns in the music room.
 * SMITHY: The sword in the anvil dungeon.
 
-The config file is parsed as a list of changes to the categories.
-Categories have 5 levels, 0-4, corresponding to the 5 levels of the dungeon.
-You can either clear a category (all levels), add a piece of loot to a category level, or add a piece of loot to all levels of a category.
+## WeightedLoot Structures
 
-the default loot systems are added with a weight value of 1000, so you just make your additions relative to that (10 for 1%, or 2000 for 200% for example)
+These are recursive forms
 
-## Example Configuration
+* Object: (A single item)
+  * "weight": int - numeric weight for randomization
+  * "loot": Object weighted Loot
+* Array: (weighted list of loot)
+  * WeightedLoot
 
-```javascript
-{
-	"CustomLoot": [
-		{"clear" : "FOOD"},
-		{"addAll" : {"type" : "FOOD", "id" : 357, "meta" : 0, "min" : 2, "max" : 5, "weight" : 10}},
-		{"add" : {"level" : 1, "type" : "FOOD", "id" : 322, "meta" : 0, "min" : 2, "max" : 5, "weight" : 10}},
-		{"add" : {"level" : 1, "type" : "ORE", "id" : 331, "meta" : 0, "min" : 5, "max" : 10, "weight" : 200}}
-	]
-}
-```
+## Loot definition
 
-this first clears the food category, clearing the default loot from it, then adds cookies to all food levels, then adds golden apples to level 1 food. then adds redstone to level 1 ores.
+* "name": String - Item/Block name
+* "meta": int - Item damage/metadata
+* "min": int - min stack size
+* "max": int - max stack size
+* "nbt": Object - NBT compound
+
+## NBT compound
+
+END, BYTE, SHORT, INT, LONG, FLOAT, DOUBLE, BYTEARRAY, STRING, LIST, COMPOUND, INTARRAY
+
+Tags are represented in JSON as: "TagName" : NBT
+
+### NBT
+
+* BYTE: Object
+  * "type" : "BYTE"
+  * "value" : int
+* SHORT: Object
+  * "type" : "SHORT"
+  * "value" : int
+* INT: Object
+  * "type" : "INT"
+  * "value" : int
+* LONG: Object
+  * "type" : "LONG"
+  * "value" : int
+* FLOAT: Object
+  * "type" : "FLOAT"
+  * "value" : double
+* DOUBLE: Object
+  * "type" : "DOUBLE"
+  * "value" : double
+* BYTEARRAY: Object
+  * "type" : "BYTEARRAY"
+  * "value" : Array
+    * int
+* STRING: Object
+  * "type" : "STRING"
+  * "value" : int
+* LIST: Object
+  * "type" : NBTType
+  * Array
+    * NBTValues
+* INTARRAY: Object
+  * "type" : "INTARRAY"
+  * Array
+    * int
+
+
+
+
