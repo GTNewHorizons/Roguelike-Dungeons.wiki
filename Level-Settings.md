@@ -28,32 +28,31 @@ All fields are optional
 
 ## SubStructures
 
-* BlockSet: "primary" and "secondary" theme elements
-  * Object
-    * "walls" : an IBlockFactory structure
-    * "pillar" : an IBlockFactory structure
-    * "stair" : must be a METABLOCK type
-* IBlockFactory: Provides a block in some abstract way. (Recursive form)
+* BlockSet: Object - "primary" and "secondary" theme elements
+  * "walls" : an IBlockFactory structure
+  * "pillar" : an IBlockFactory structure
+  * "stair" : must be a METABLOCK type
+* IBlockFactory: Object - Provides a block in some abstract way. (Recursive form)
   * "type" : IBlockFactory type
   * "data" : Element containing information about the IBlockFactory
 * METABLOCK: - Object - provides a single block,
   * "id" : int
   * "meta" : int - optional
   * "flag" : int - optional
-* WEIGHTED : Array of Weighted Random
+* WEIGHTED: Array - of Weighted Random
   * Object
     * "type" : String - IBlockFactory type name
     * "data" : Object - IBlockFactory data
     * "weight" - int
-* CHECKERS : Array of exactly two of the following:
+* CHECKERS: Array - of exactly two of the following:
   * Object
     * "type" : String IBlockFactory type
     * "data" : Object - IBlockFactory data
-* JUMBLE : Array of evenly distributed but random
+* JUMBLE: Array - of evenly distributed but random
   * Object
     * "type" : String IBlockFactory type
     * "data" : Object - IBlockFactory data
-* STRIPES : Array of striped diagonal pattern
+* STRIPES: Array - of striped diagonal pattern
   * Object
     * "type" : String IBlockFactory type
     * "data" : Object - IBlockFactory data
