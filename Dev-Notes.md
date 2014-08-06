@@ -69,4 +69,5 @@ The mod jar file should be in build/libs
 ## External Links
 
 Build environment demonstration video
+
 https://www.youtube.com/watch?v=FxCdgDSldN8
