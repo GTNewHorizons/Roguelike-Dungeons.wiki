@@ -1,13 +1,13 @@
 To add customization files to config/roguelike_dungeons/settings/
 
 ## Structure
-
-* "name" : String - required field - can be whatever you want, but make it unique or you'll overwrite previous settings files with the same name.
-* "inherit" : Array - optional field - a list of previous settings.
+* Object
+  * "name" : String - required field - can be whatever you want, but make it unique or you'll overwrite previous settings files with the same name.
+  * "inherit" : Array - optional field - a list of previous settings.
   * String - Name of previous setting to use. Interpreted from left to right.
-* "criteria" : Object - See Spawning Criteria below
-* "levels" : Object - optional field - 
-  * "0" to "4": Object - [Level Setting](https://github.com/Greymerk/minecraft-roguelike/wiki/Level-Settings)
+  * "criteria" : Object - See Spawning Criteria below
+  * "levels" : Object - optional field - 
+    * "0" to "4": Object - [Level Setting](https://github.com/Greymerk/minecraft-roguelike/wiki/Level-Settings)
 
 ## Organizing files
 
