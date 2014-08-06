@@ -1,4 +1,3 @@
-
 ## Structures
 
 All fields are optional
@@ -7,7 +6,10 @@ All fields are optional
 * "range" - int - distance the level will spread
 * "rooms":
   * Array
-    * Object (See rooms below)
+    * Object
+      * "mode" : String method for choosing "single" or "random"
+      * "type" : String A Dungeon (room) type
+      * "weight" : int -Only required if mode is "random"-
 * "secrets" : Array of 
   * Array
     * Object
@@ -63,12 +65,6 @@ All fields are optional
   * Object
     * "type" : String IBlockFactory type
     * "data" : Object - IBlockFactory data
-
-* A room:
-  * Object
-    * "mode" : String method for choosing "single" or "random"
-    * "type" : String A Dungeon (room) type
-    * "weight" : int -Only required if mode is random-
 
 ## Type Lists
 
