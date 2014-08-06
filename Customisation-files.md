@@ -7,7 +7,7 @@ To add customization files to config/roguelike_dungeons/settings/
   * String - Name of previous setting to use. Interpreted from left to right.
 * "criteria" : Object - See Spawning Criteria below
 * "levels" : Object - optional field - 
-  "0" to "4": Object - [Level Setting](https://github.com/Greymerk/minecraft-roguelike/wiki/Level-Settings)
+  * "0" to "4": Object - [Level Setting](https://github.com/Greymerk/minecraft-roguelike/wiki/Level-Settings)
 
 ## Organizing files
 
