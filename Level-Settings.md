@@ -27,6 +27,8 @@ All fields are optional
           * "type": String - Segment
           * "weight": int - weight for randomization
     * "arch" : A segment type used for regular arch ways
+* "loot": Object
+  * (Coming soon)
 
 ## SubStructures
 
