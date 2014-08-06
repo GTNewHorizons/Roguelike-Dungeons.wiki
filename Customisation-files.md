@@ -1,4 +1,6 @@
-To add customization files to config/roguelike_dungeons/settings/
+Add customization files to config/roguelike_dungeons/settings/
+
+The "settings" directory is not created automatically, you need to manually add it.
 
 ## Structure
 * Object
