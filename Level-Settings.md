@@ -35,7 +35,7 @@ All fields are optional
   * "type" : IBlockFactory type
   * "data" : Element containing information about the IBlockFactory
 * METABLOCK: - Object - provides a single block,
-  * "id" : int
+  * "name" : String - block name (required)
   * "meta" : int - optional
   * "flag" : int - optional
 * WEIGHTED: Array - of Weighted Random
