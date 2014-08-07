@@ -22,7 +22,7 @@ All fields are optional
       * Object
         * "type": String - Segment
         * "weight": int - weight for randomization
-    * "arch" : String - A segment type used for regular arch ways
+  * "arch" : String - A segment type used for regular arch ways
 * "loot": Object - [Loot Setting](https://github.com/Greymerk/minecraft-roguelike/wiki/Loot-Customisation)
 
 ## SubStructures
