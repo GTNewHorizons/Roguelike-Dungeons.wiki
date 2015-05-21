@@ -13,4 +13,5 @@ Roguelike Dungeons provides the ability to customise:
 # External resources
 * http://json.org/ Json Reference
 * http://jsonlint.com/ Json Validator
+* https://www.jsoneditoronline.org/ Json editor
 * http://www.minecraftinfo.com/idnamelist.htm Item/Block name list
