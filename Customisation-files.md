@@ -27,7 +27,7 @@ All fields are optional. Adding no fields will permit the dungeon to spawn anywh
 
 * "dimensionBL": Array - dimension blacklist
   * int - Dimension ID
-* "dimensionWL": Array - dimension blacklist
+* "dimensionWL": Array - dimension whitelist
   * int - Dimension ID
 * "biomes": Array
   * String - Biome Name
