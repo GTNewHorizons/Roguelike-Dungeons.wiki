@@ -9,9 +9,12 @@ Settings files can be named whatever you like, but order matters when using inhe
   * "name" : String - required field - can be whatever you want, but make it unique or you'll overwrite previous settings files with the same name.
   * "inherit" : Array - optional field - a list of previous settings.
      * String - Name of previous setting to use. Interpreted from left to right.
-  * "criteria" : Object - See Spawning Criteria below
-  * "levels" : Object - optional field - 
-    * "0" to "4": Object - [Level Setting](https://github.com/Greymerk/minecraft-roguelike/wiki/Level-Settings)
+  * "criteria" : Object - See Spawning Criteria
+  * "tower" : Object - (optional) See tower settings
+  * "loot_rules" : Array
+     * Object - Loot item
+  * "levels" : Object - (optional) - [Level Setting](https://github.com/Greymerk/minecraft-roguelike/wiki/Level-Settings) 
+    * "0" to "4": Object 
 
 ## Organizing files
 
