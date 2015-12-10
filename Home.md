@@ -1,14 +1,13 @@
 #Roguelike Dungeons Wiki
 
-**### NOTE: Content related to customisation may be out of date ###**
-
-This is the wiki documentation for Roguelike Dungeons. A mod for minecraft that adds procedurally generated dungeon strongholds to the world.
+This is the wiki documentation for Roguelike Dungeons.
 
 Roguelike Dungeons provides the ability to customise:
 
 * Chest Loot
 * Block patterns used for walls
-* Rooms
+* Level room selections
+* corridor features
  
 # External resources
 * http://json.org/ Json Reference
