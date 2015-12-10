@@ -1,49 +1,61 @@
-#Loot Customization
+#Loot Rules
 
-All loot categories must be a predefined loot category, any number of them you like. see below.
-"Loot Category": Object - WeightedLoot
+Loot rules are processed against chests assigned a matching Treasure type. The chest types are hard coded into the various bits of world generation built into the mod. This is mainly for thematic reasons. It wouldn't make much sense to find a food chest in a crypt for example.
 
-##Loot Categories
+## Loot Rule Structure
 
-* WEAPON: a weapon that spawns in weapon chests (Bows & Swords by default)
-* ARMOUR: Armour that spawns in armour chests.
-* BLOCK: spawns in the storage room, and in tool chests
-* JUNK: The random bits and bobs that spawn in all chests
-* ORE: Spawns in ore chests and in tool chests
-* TOOL: spawns in tool chests
-* POTION: spawns in potion and weapon chests
-* FOOD: spawns in starter, food and weapon chests
-* ENCHANTBOOK: spawns in middle slot in enchanting chests
-* ENCHANTBONUS: spawns 2 in enchanting chests
-* SUPPLY: spawns in supply chests
-* MUSIC: A record that spawns in the music room.
-* SMITHY: The sword in the anvil dungeon.
+* Object
+  * "type" : String (Treasure Type)
+  * "loot" : Array (A list of Loot Items)
+  * "each" : Boolean (If true, then this rule will add 'quantity' loot to each chest of this type. otherwise the specified 'quantity' will be distributed among all the chests of the type specified)
+  * "level" : Integer (0-4 the dungeon level that this rule targets)
+  * "quantity" : Integer (Number of items to add)
 
-## WeightedLoot Structures
+## Treasure Types
 
-These are recursive forms
+The following explains what's included in these chest types by default
 
+* ARMOUR : A piece of armour and some consumables
+* WEAPONS : A weapon and some consumables
+* BLOCKS : A few stacks of blocks
+* ENCHANTING : An enchanted book and some experience bottles
+* FOOD : A few stacks of food
+* ORE : A few stacks of ore
+* POTIONS : A few stacks of potions
+* STARTER : Pantaloons and other gubbins. Also the mod book.
+* TOOLS : A tool and some ore
+* SUPPLIES : Various bits and bobs, often includes seeds and saplings
+* SMITH : A Tempered blade and some ore
+* MUSIC : A record
+* SPECIAL : A special version of enchanted armour or weapon
+* REWARD : Nothing by default. This is included in special reward rooms.
+* EMPTY : Nothing. This chest is excluded from rules that target all chests.
+
+## Weighted Loot
+
+### Single
 * Object: (A single item)
+  * "data": Object
+    * "name": String - Item/Block name
+    * "meta": int - Item damage/metadata
+    * "min": int - min stack size
+    * "max": int - max stack size
+    * "nbt": Object - NBT compound
   * "weight": int - numeric weight for randomization
-  * "loot": Object weighted Loot
+
+### Multiple
 * Array: (weighted list of loot)
-  * WeightedLoot
-
-## Loot definition
-
-* "name": String - Item/Block name
-* "meta": int - Item damage/metadata
-* "min": int - min stack size
-* "max": int - max stack size
-* "nbt": Object - NBT compound
+  * "data" : Object or Array (Weighted Loot - Recursion)
+  * "weight" : int - numeric weight for randomization
 
 ## NBT compound
 
+nbt is often necessary when specifying modded item data. You may need to dig for this information using NBTEdit.
+
+### NBT Types
 END, BYTE, SHORT, INT, LONG, FLOAT, DOUBLE, BYTEARRAY, STRING, LIST, COMPOUND, INTARRAY
 
-Tags are represented in JSON as: "TagName" : NBT
-
-### NBT
+### NBT Details
 
 * BYTE: Object
   * "type" : "BYTE"
@@ -71,12 +83,13 @@ Tags are represented in JSON as: "TagName" : NBT
   * "type" : "STRING"
   * "value" : int
 * LIST: Object
-  * "type" : NBTType
-  * Array
-    * NBTValues
+  * "type" : "LIST"
+  * "value" : Object
+    * "type : NBT (The type of NBT this list contains)
+    * "value" : Array (Contains NBT type things)
 * INTARRAY: Object
   * "type" : "INTARRAY"
-  * Array
+  * "value" : Array
     * int
 
 
