@@ -44,8 +44,9 @@ The following explains what's included in these chest types by default
   * "weight": int - numeric weight for randomization
 
 ### Multiple
-* Array: (weighted list of loot)
-  * "data" : Object or Array (Weighted Loot - Recursion)
+* Object: (weighted list of loot)
+  * "data" : Array
+    * Object (Weighted Loot - Recursion)
   * "weight" : int - numeric weight for randomization
 
 ## NBT compound
