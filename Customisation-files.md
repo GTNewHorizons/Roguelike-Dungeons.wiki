@@ -36,6 +36,9 @@ All fields are optional. Adding no fields will permit the dungeon to spawn anywh
 
 ### Tower Structure
 
+Tower types available so far:
+ROGUE, ENIKO, ETHO, PYRAMID, JUNGLE, WITCH, HOUSE;
+
 * "tower" : Object
   * "type" : String
   * "theme" : Object (see Themes)
