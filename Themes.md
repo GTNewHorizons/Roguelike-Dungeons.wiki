@@ -51,15 +51,14 @@ The available base themes are:
 * Object (root)
   * "walls" BlockFactory
   * "pillar" BlockFactory
-  * "stair" Block
+  * "stair" MetaBlock
   * "floor" BlockFactory: 
 
 ## BlockFactory Types
 
-* METABLOCK: - Object - A single block. Counts as a BlockFactory
+* METABLOCK: - Object - Block and Metadata. Counts as a BlockFactory
   * "name" : String - block name (required)
   * "meta" : int - optional
-  * "flag" : int - optional
 * WEIGHTED: Array - of Weighted Random
   * Object
     * "type" : String - BlockFactory Type
