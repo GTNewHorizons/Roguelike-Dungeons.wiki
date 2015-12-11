@@ -68,5 +68,5 @@ The mod jar file should be in build/libs
 
 Build environment demonstration video
 
-https://www.youtube.com/watch?v=FxCdgDSldN8
-http://www.minecraftforge.net/forum/index.php?topic=14048.0
+* https://www.youtube.com/watch?v=FxCdgDSldN8
+* http://www.minecraftforge.net/forum/index.php?topic=14048.0
