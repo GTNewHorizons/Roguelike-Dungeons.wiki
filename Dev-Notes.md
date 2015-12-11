@@ -66,7 +66,5 @@ The mod jar file should be in build/libs
 
 ## External Links
 
-Build environment demonstration video
-
-* https://www.youtube.com/watch?v=FxCdgDSldN8
+[TUTORIAL] Getting Started with ForgeGradle
 * http://www.minecraftforge.net/forum/index.php?topic=14048.0
