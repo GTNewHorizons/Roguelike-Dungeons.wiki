@@ -38,9 +38,7 @@ You should now see minecraft-roguelike in your package explorer
   * Project:
     * minecraft-roguelike
   * Main Class:
-    * net.minecraft.launchwrapper.Launch
-  * Program Arguments:
-    * --version 1.6 --tweakClass cpw.mods.fml.common.launcher.FMLTweaker --username=ForgeDevName --accessToken FML --userProperties={}
+    * GradleStart
   * VM arguments:
     * -Dfml.ignoreInvalidMinecraftCertificates=true
 3. Hit Apply
@@ -71,3 +69,4 @@ The mod jar file should be in build/libs
 Build environment demonstration video
 
 https://www.youtube.com/watch?v=FxCdgDSldN8
+http://www.minecraftforge.net/forum/index.php?topic=14048.0
