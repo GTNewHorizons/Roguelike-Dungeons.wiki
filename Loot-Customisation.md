@@ -96,7 +96,7 @@ END, BYTE, SHORT, INT, LONG, FLOAT, DOUBLE, BYTEARRAY, STRING, LIST, COMPOUND, I
 ## Demo Settings
 
 These settings are a total replacement of the default loot.
-* https://github.com/Greymerk/minecraft-roguelike/files/56031/loot-settings-demo.zip
+* [loot-settings-demo.zip](https://github.com/Greymerk/minecraft-roguelike/files/60656/loot-settings-demo.zip)
 
 Note that without the override loot rules directive these loot rules will process on top of the defaults. This makes it easy to add a few things to the default loot pool.
 
