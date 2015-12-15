@@ -1,6 +1,6 @@
 # Dungeon Themes
 
-**The information on this page is long out of date**
+**The information on this page is long out of date, but kept for legacy reasons**
 
 ## Configuration general structure
 
