@@ -27,7 +27,6 @@ The following explains what's included in these chest types by default
 * SUPPLIES : Various bits and bobs, often includes seeds and saplings
 * SMITH : A Tempered blade and some ore
 * MUSIC : A record
-* SPECIAL : A special version of enchanted armour or weapon
 * REWARD : Nothing by default. This is included in special reward rooms.
 * EMPTY : Nothing. This chest is excluded from rules that target all chests.
 
