@@ -1,5 +1,7 @@
 # Dungeon Themes
 
+**The information on this page is long out of date**
+
 ## Configuration general structure
 
 * DungeonConfig: Array of configurations
