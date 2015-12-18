@@ -8,6 +8,26 @@ The level settings are defined for each level in a dungeon.
   * SpawnerType : Object
     * Array : Spawnable (Object)
 
+# SpawnerType
+
+SpawnerType refers to a set of enum constants defined in Roguelike Dungeons. The available options are as follows:
+
+* CREEPER
+* CAVESPIDER
+* SPIDER
+* SKELETON
+* ZOMBIE
+* SILVERFISH
+* ENDERMAN
+* WITCH
+* WITHERBOSS
+* BAT
+* LAVASLIME
+* BLAZE
+* SLIME
+* PRIMEDTNT
+* PIGZOMBIE
+
 # Spawnable (Object)
 
 A Spawnable is includes all the information needed to set up a spawner.
