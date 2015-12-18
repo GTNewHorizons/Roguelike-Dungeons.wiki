@@ -21,6 +21,8 @@ All fields are optional
         * "type": String - Segment
         * "weight": int - weight for randomization
   * "arch" : String - A segment type used for regular arch ways
+* "spawners" : Object [SpawnerSettings](https://github.com/Greymerk/minecraft-roguelike/wiki/Spawner-Settings)
+* "generator" : String (Generator)
 
 ## Type Lists
 
@@ -32,3 +34,5 @@ All fields are optional
   * ARCH, FIREARCH, FIREPLACE, SHELF, INSET, MOSSYARCH, MUSHROOM, NETHERARCH,
   * NETHERSTRIPE, NETHERWART, NETHERLAVA, JUNGLE, BOOKS, SPAWNER, 
   * WHEAT, TOMB, CHEST, SILVERFISH, SKULL, FLOWERS, DOOR
+* Generator:
+  * CLASSIC, MST
