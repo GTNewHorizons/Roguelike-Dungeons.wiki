@@ -5,8 +5,9 @@ The level settings are defined for each level in a dungeon. The idea behind thes
 # Structure
 
 * Object
-  * Object (SpawnerType)
-    * Array : Object (Spawnable)
+  * SpawnerType : Object
+    * Array
+      * Object : (Spawnable)
 
 # SpawnerType
 
@@ -36,8 +37,9 @@ A "Spawnable" includes all the information needed to set up a spawner.
 
 * Object
   * "name" : String (required) (MobIDString)
-  * "equip" : boolean (optional) (false if you want this spawner to not equip mobs with roguelike gear. true by default)
-  * "meta" : Object (optional) (NBTCompound - custom mob nbt data) 
+  * "equip" : boolean (optional - default : true) (set to false to disable roguelike equipment)
+  * "meta" : Object (optional) (NBTCompound - custom mob nbt data)
+  * "weight" : Integer (optional - default : 1)
 
 # MobIDStrings
 
