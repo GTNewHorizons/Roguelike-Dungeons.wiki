@@ -52,7 +52,7 @@ The available base themes are:
   * "walls" BlockFactory
   * "pillar" BlockFactory
   * "stair" MetaBlock (Stair block that supports standard minecraft stair BlockStates)
-  * "floor" BlockFactory: 
+  * "floor" BlockFactory (optional - defaults to "walls")
 
 ## BlockFactory Types
 
