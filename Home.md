@@ -2,12 +2,15 @@
 
 This is the wiki documentation for Roguelike Dungeons.
 
-Roguelike Dungeons provides the ability to customise:
+# Dungeon Customisation
 
-* Chest Loot
-* Block patterns used for walls
-* Level room selections
-* corridor features
+The following is a tree to help understand the structure of dungeon settings. It's best to approach the documentation from the top down.
+
+* [Dungeon Settings](https://github.com/Greymerk/minecraft-roguelike/wiki/Dungeon-Settings)
+  * [Loot Settings](https://github.com/Greymerk/minecraft-roguelike/wiki/Loot-Customisation)
+  * [Level Settings](https://github.com/Greymerk/minecraft-roguelike/wiki/Level-Settings)
+    * [Themes and Blocks](https://github.com/Greymerk/minecraft-roguelike/wiki/Theme-and-Blocks)
+    * Spawner Settings
  
 # External resources
 * http://json.org/ Json Reference
