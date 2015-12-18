@@ -5,8 +5,8 @@ The level settings are defined for each level in a dungeon. The idea behind thes
 # Structure
 
 * Object
-  * SpawnerType : Object
-    * Array : Spawnable (Object)
+  * Object (SpawnerType)
+    * Array : Object (Spawnable)
 
 # SpawnerType
 
