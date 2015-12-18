@@ -10,7 +10,7 @@ The following is a tree to help understand the structure of dungeon settings. It
   * [Loot Settings](https://github.com/Greymerk/minecraft-roguelike/wiki/Loot-Customisation)
   * [Level Settings](https://github.com/Greymerk/minecraft-roguelike/wiki/Level-Settings)
     * [Themes and Blocks](https://github.com/Greymerk/minecraft-roguelike/wiki/Theme-and-Blocks)
-    * Spawner Settings
+    * [Spawner Settings](https://github.com/Greymerk/minecraft-roguelike/wiki/Spawner-Settings)
  
 # External resources
 * http://json.org/ Json Reference
