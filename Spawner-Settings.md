@@ -30,7 +30,7 @@ SpawnerType refers to a set of enum constants defined in Roguelike Dungeons. The
 
 # Spawnable (Object)
 
-A Spawnable is includes all the information needed to set up a spawner.
+A "Spawnable" includes all the information needed to set up a spawner.
 
 ## Strucure
 
