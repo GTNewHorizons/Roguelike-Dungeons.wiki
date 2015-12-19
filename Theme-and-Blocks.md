@@ -49,15 +49,16 @@ The available base themes are:
 ## BlockSet Structure
 
 * Object (root)
-  * "walls" BlockFactory
-  * "pillar" BlockFactory
-  * "stair" MetaBlock (Stair block that supports standard minecraft stair BlockStates)
-  * "floor" BlockFactory (optional - defaults to "walls")
+  * "walls" : Object - BlockFactory
+  * "pillar" Object - BlockFactory
+  * "stair" : Object - MetaBlock (Stair block that supports standard minecraft stair BlockStates)
+  * "floor" : Object - BlockFactory (optional - defaults to "walls")
 
-## BlockFactory Types
+## BlockFactory
 
 ### METABLOCK
-Block and Metadata. Counts as a BlockFactory
+
+MetaBlocks are just blocks with metadata. All other BlockFactory objects are some kind of collection of MetaBlocks.
 
 * Object
   * "type" : String ("METABLOCK")
@@ -73,7 +74,7 @@ MetaBlocks also have a shorthand format
 
 ### WEIGHTED
 
-A list of weighted random blocks
+Random blocks, with weighted distribution. Higher weight values means more common.
 
 * Object
   * "type" : String ("WEIGHTED")
@@ -82,6 +83,9 @@ A list of weighted random blocks
       * "weight" - int (included element in the object)
 
 ### JUMBLE
+
+Random blocks, with even distribution.
+
 * Object
   * "type" : String ("JUMBLE")
   * "data" : Array
@@ -89,7 +93,28 @@ A list of weighted random blocks
 
 ### STRIPES
 
+Diagonal stripes in a 3D plain.
+
 * Object
   * "type" : String ("STRIPES")
   * "data" : Array
     * Object - BlockFactory
+
+### LAYERS
+
+Horizontal stripes.
+
+* Object
+  * "type" : String ("LAYERS")
+  * "data" : Array
+    * Object - BlockFactory
+
+### COLUMNS
+
+Veritcal columns of blocks based on x/z position. Will appear as checkers from the top down.
+
+* Object
+  * "type" : String ("COLUMNS")
+  * "data" : Array
+    * Object - BlockFactory
+
