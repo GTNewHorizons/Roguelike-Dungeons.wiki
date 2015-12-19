@@ -3,7 +3,7 @@ A Theme defines the blocks used in structure generation. There are three main pa
 ## Structure
 
 * Object (root)
-  * "base" : String (optional)
+  * "base" : String - BaseTheme (optional)
   * "primary" : BlockSet (optional) Main structural walls
   * "secondary" : BlockSet (optional) Decorative feature walls
 
