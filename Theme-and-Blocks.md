@@ -56,19 +56,40 @@ The available base themes are:
 
 ## BlockFactory Types
 
-* METABLOCK: - Object - Block and Metadata. Counts as a BlockFactory
+### METABLOCK
+Block and Metadata. Counts as a BlockFactory
+
+* Object
+  * "type" : String ("METABLOCK")
+  * "data" : Object
+    * "name" : String - block name (required)
+    * "meta" : int - optional
+
+MetaBlocks also have a shorthand format
+
+* Object
   * "name" : String - block name (required)
   * "meta" : int - optional
-* WEIGHTED: Array - of Weighted Random
-  * Object
-    * "type" : String - BlockFactory Type
-    * "data" : Object - BlockFactory
-    * "weight" - int
-* JUMBLE: Array - of evenly distributed but random
-  * Object
-    * "type" : String - BlockFactory Type
-    * "data" : Object - BlockFactory
-* STRIPES: Array - of striped diagonal pattern
-  * Object
-    * "type" : String - BlockFactory Type
-    * "data" : Object - BlockFactory
+
+### WEIGHTED
+
+A list of weighted random blocks
+
+* Object
+  * "type" : String ("WEIGHTED")
+  * "data" : Array
+    * Object - BlockFactory
+      * "weight" - int (included element in the object)
+
+### JUMBLE
+* Object
+  * "type" : String ("JUMBLE")
+  * "data" : Array
+    * Object - BlockFactory
+
+### STRIPES
+
+* Object
+  * "type" : String ("STRIPES")
+  * "data" : Array
+    * Object - BlockFactory
