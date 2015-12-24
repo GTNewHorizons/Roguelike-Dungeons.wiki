@@ -4,7 +4,7 @@ This is the wiki documentation for Roguelike Dungeons.
 
 # Dungeon Customisation
 
-The following is a tree to help understand the structure of dungeon settings. It's best to approach the documentation from the top down.
+The following is an outline to help understand the structure of dungeon settings. It's best to approach the documentation from the top down.
 
 * [Dungeon Settings](https://github.com/Greymerk/minecraft-roguelike/wiki/Dungeon-Settings)
   * [Loot Settings](https://github.com/Greymerk/minecraft-roguelike/wiki/Loot-Customisation)
