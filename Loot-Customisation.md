@@ -39,6 +39,7 @@ The following explains what's included in these chest types by default
     * "meta": int - Item damage/metadata
     * "min": int - min stack size
     * "max": int - max stack size
+    * "ench" : int - level of random enchants (same mechanism as enchanting table)
     * "nbt": Object - NBT compound
   * "weight": int - numeric weight for randomization
 
