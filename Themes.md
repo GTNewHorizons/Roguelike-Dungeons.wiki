@@ -2,7 +2,7 @@ A Theme defines the blocks used in structure generation.
 
 There are three main parts; the "base" which may refer to a built-in theme, so you can avoid doing extra work. There's also the "primary" and "secondary" BlockSets which override the selected base theme.
 
-If a base is not selected then it will be layers on top of previously defined themes further back in the inheritance chain. This allows you to define themes which only change a single aspect of other themes.
+If a base is not selected then your primary and secondary blocksets will be layered on top of previously defined themes further back in the inheritance chain. This allows you to define themes which only change a single aspect of other themes.
 
 ## Structure
 
