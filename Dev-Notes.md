@@ -48,3 +48,6 @@ The mod jar file should be in build/libs
 
 [TUTORIAL] Getting Started with ForgeGradle
 * http://www.minecraftforge.net/forum/index.php?topic=14048.0
+
+Lex's Video regarding gradle
+* https://www.youtube.com/watch?v=8VEdtQLuLO0
