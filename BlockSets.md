@@ -12,3 +12,67 @@ All fields are optional
   * "door" : Door
   * "lightblock" : BlockFactory
   * "liquid" : BlockFactory
+
+## BlockFactory
+
+### METABLOCK
+
+MetaBlocks are just blocks with metadata. All other BlockFactory objects are some kind of collection of MetaBlocks.
+
+* Object
+  * "type" : String ("METABLOCK")
+  * "data" : Object
+    * "name" : String - block name (required)
+    * "meta" : int - optional
+
+MetaBlocks also have a shorthand format
+
+* Object
+  * "name" : String - block name (required)
+  * "meta" : int - optional
+
+### WEIGHTED
+
+Random blocks, with weighted distribution. Higher weight values means more common.
+
+* Object
+  * "type" : String ("WEIGHTED")
+  * "data" : Array
+    * Object - BlockFactory
+      * "weight" - int (included element in the object)
+
+### JUMBLE
+
+Random blocks, with even distribution.
+
+* Object
+  * "type" : String ("JUMBLE")
+  * "data" : Array
+    * Object - BlockFactory
+
+### STRIPES
+
+Diagonal stripes in a 3D plain.
+
+* Object
+  * "type" : String ("STRIPES")
+  * "data" : Array
+    * Object - BlockFactory
+
+### LAYERS
+
+Horizontal stripes.
+
+* Object
+  * "type" : String ("LAYERS")
+  * "data" : Array
+    * Object - BlockFactory
+
+### COLUMNS
+
+Veritcal columns of blocks based on x/z position. Will appear as checkers from the top down.
+
+* Object
+  * "type" : String ("COLUMNS")
+  * "data" : Array
+    * Object - BlockFactory
