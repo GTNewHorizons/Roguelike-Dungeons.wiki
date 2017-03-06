@@ -46,14 +46,6 @@ The available base themes are:
 * SANDSTONERED: Red sandstone with red sand mixed in
 * HOUSE: Stone walls and wooden highlights
 
-## BlockSet Structure
-
-* Object (root)
-  * "walls" : Object - BlockFactory
-  * "pillar" Object - BlockFactory
-  * "stair" : Object - MetaBlock (Stair block that supports standard minecraft stair BlockStates)
-  * "floor" : Object - BlockFactory (optional - defaults to "walls")
-
 ## BlockFactory
 
 ### METABLOCK
