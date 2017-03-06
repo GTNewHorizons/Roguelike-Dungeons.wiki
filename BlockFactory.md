@@ -1,9 +1,8 @@
-A BlockFactory is an object similar to a brush in a paint program. It's used in structure generation to supply blocks to shapes. All BlockFactory types are defined recursively, in that they may contain one or more BlockFactories. The MetaBlock is the base BlockFactory type, and the only one which may not contain another BlockFactory.
+A BlockFactory is an object similar to a brush in a paint program. It's used in structure generation to supply blocks to shapes. All BlockFactory types are defined recursively, in that they may contain one or more BlockFactories.
 
 ## METABLOCK
-
-MetaBlocks are just blocks with metadata. All other BlockFactory objects are some kind of collection of MetaBlocks.
-
+MetaBlocks are just block names with metadata.
+All other BlockFactory objects are some kind of collection of MetaBlocks.
 ### Structure
 * Object
   * "type" : String ("METABLOCK")
@@ -12,7 +11,6 @@ MetaBlocks are just blocks with metadata. All other BlockFactory objects are som
     * "meta" : int - optional
 
 MetaBlocks also have a shorthand format
-
 * Object
   * "name" : String - block name (required)
   * "meta" : int - optional
