@@ -9,7 +9,7 @@ Tower refers to the above-ground area of the dungeon, including the stairway (or
 ## Types
 
 * ROGUE - The default tower type
-* ENIKO - The tall slender towers found in mountains, designed by @Enichan
+* ENIKO - The tall slender towers found in mountains, designed by [Enichan](https://github.com/Enichan)
 * ETHO - Death Games hub from MindCrack(TM) Season 4(?) designed by Ethoslab
 * PYRAMID - A temple type structure found in deserts
 * JUNGLE - A large temple with grass, logs, and jungle leaves. Typically found in jungles
