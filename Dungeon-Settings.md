@@ -14,7 +14,7 @@ Files are parsed in alphabetical order. Rename them so that files that inherit a
   * "inherit" : Array - optional field - a list of inherited previous settings.
      * String - Name of previous setting to use. Interpreted from left to right.
   * "criteria" : Object - (Spawning Criteria) Without a criteria the setting is considered abstract and will not be spawned naturally.
-  * "tower" : Object - (optional) See Tower Settings
+  * "tower" : Object - (optional) See [Tower Settings](https://github.com/Greymerk/minecraft-roguelike/wiki/Tower-Settings)
   * "overrides" : Array (Setting Types)
     * String (LOOT, LOOTRULES, SECRETS, ROOMS, THEMES, SEGMENTS, SIZE, GENERATORS)
   * "loot_rules" : Array
