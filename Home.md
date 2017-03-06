@@ -7,6 +7,7 @@ This is the wiki documentation for Roguelike Dungeons.
 The following is an outline to help understand the structure of dungeon settings. It's best to approach the documentation from the top down.
 
 * [Dungeon Settings](https://github.com/Greymerk/minecraft-roguelike/wiki/Dungeon-Settings)
+  * [Tower Settings](https://github.com/Greymerk/minecraft-roguelike/wiki/Tower-Settings)
   * [Loot Settings](https://github.com/Greymerk/minecraft-roguelike/wiki/Loot-Customisation)
   * [Level Settings](https://github.com/Greymerk/minecraft-roguelike/wiki/Level-Settings)
     * [Themes](https://github.com/Greymerk/minecraft-roguelike/wiki/Themes)
