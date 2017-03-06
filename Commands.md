@@ -19,3 +19,5 @@ The in-game commands are mainly intended for debugging and testing.
   * in case of an error, reload will fail with a report of the failure reason. It is intended that eventually every possible failure will have an associated error message.
 * `roguelike settings list`
   * lists all available settings
+* `roguelike biome`
+  * shows current biome and forge biome dictionary types. useful for debugging
