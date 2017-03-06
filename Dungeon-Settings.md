@@ -35,13 +35,3 @@ All fields are optional. Adding no fields will permit the dungeon to spawn anywh
 * "biomeTypes": Array
   * String - Forge Biome Dictionary Name
 * "weight": int - If multiple criteria are met, weight will determine the odds of each settings file being picked for generation at the time that a dungeon is spawned.
-
-### Tower Structure
-
-Tower types available so far:
-
-ROGUE, ENIKO, ETHO, PYRAMID, JUNGLE, WITCH, HOUSE;
-
-* "tower" : Object
-  * "type" : String
-  * "theme" : Object (see Themes)
