@@ -16,7 +16,7 @@ You'll wind up with a directory called "minecraft-roguelike" in your current wor
 
 Open a command window in the minecraft-roguelike directory
 
-type `gradlew setupDevWorkspace eclipse`
+type `gradlew setupDecompWorkspace eclipse`
 
 ## Import project
 
@@ -31,30 +31,10 @@ You should now see minecraft-roguelike in your package explorer
 ## Run Configurations
 
 1. Run -> Run Configurations...
-2. Double click Java Application
-3. Add the following info
-  * Name:
-    * Client (optional)
-  * Project:
-    * minecraft-roguelike
-  * Main Class:
-    * GradleStart
-  * VM arguments:
-    * -Dfml.ignoreInvalidMinecraftCertificates=true
-3. Hit Apply
-4. Double click Java Application again
-5. Add the following info
-  * Name:
-    * Server (optional)
-  * Project:
-    * minecraft-roguelike
-  * Main Class:
-    * cpw.mods.fml.relauncher.ServerLaunchWrapper
-6. Hit Apply
+2. Click minecraft-roguelike_Client
+3. Click "Run"
 
-## Running
-
-You should now be able to run the project using the run button. Either client or server version.
+The "run" button will now do this by default.
 
 ## Build
 
