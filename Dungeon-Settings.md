@@ -7,7 +7,7 @@ Settings files can be named whatever you like, but order matters when using inhe
 ## Structure
 * Object
   * "name" : String - required field - can be whatever you want, but make it unique or you'll overwrite previous settings files with the same name.
-  * "namespace" : String - optional - used to help avoid collisions. if a namespace is not specified then it will default to 'default'. If a setting is referenced without a namespace (as through "inherit" without a namespace, it will be assumed to exist in the 'default' namespace
+  * "namespace" : String - optional - used to help avoid collisions. if a namespace is not specified then it will default to 'default'. If a setting is referenced without a namespace (as through "inherit"), it will be assumed to exist in the 'default' namespace
   * "inherit" : Array - optional field - a list of inherited previous settings.
      * String - Name of previous setting to use. Interpreted from left to right.
   * "criteria" : Object - see [Criteria](https://github.com/Greymerk/minecraft-roguelike/wiki/Criteria)
