@@ -2,7 +2,7 @@ Tower refers to the above-ground area of the dungeon, including the stairway (or
 
 ## Structure
 
-* root: Object
+* Object
   * "type" : String - See Types below,
   * "theme" : See [Themes](https://github.com/Greymerk/minecraft-roguelike/wiki/Theme-and-Blocks)
 
