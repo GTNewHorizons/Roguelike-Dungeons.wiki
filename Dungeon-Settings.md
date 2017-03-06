@@ -6,7 +6,7 @@ Settings files can be named whatever you like. I tend to either use .txt or .jso
   * "name" : String - required field - can be whatever you want, but make it unique or you'll overwrite previous settings files with the same name.
   * "namespace" : String - optional - used to help avoid collisions. if a namespace is not specified then it will default to 'default'. If a setting is referenced without a namespace (as through "inherit"), it will be assumed to exist in the 'default' namespace
   * "inherit" : Array - optional field - a list of inherited previous settings.
-     * String - [namespace:]namespace - ("foo:bar" where foo is the namespace, and bar is the name. Or just "bar" which is the same as "default:bar"
+     * String - [namespace:]namespace - ("foo:bar" where foo is the namespace, and bar is the name. Or just "bar" which is the same as "default:bar")
   * "criteria" : Object - see [Criteria](https://github.com/Greymerk/minecraft-roguelike/wiki/Criteria)
   * "tower" : Object - optional - see [Tower](https://github.com/Greymerk/minecraft-roguelike/wiki/Tower-Settings)
   * "overrides" : Array (Setting Types) - optional
