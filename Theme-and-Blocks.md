@@ -4,8 +4,8 @@ A Theme defines the blocks used in structure generation. There are three main pa
 
 * Object (root)
   * "base" : String - BaseTheme (optional)
-  * "primary" : BlockSet (optional) Main structural walls
-  * "secondary" : BlockSet (optional) Decorative feature walls
+  * "primary" : [BlockSet](https://github.com/Greymerk/minecraft-roguelike/wiki/BlockSets) (optional) Main structural walls
+  * "secondary" : [BlockSet](https://github.com/Greymerk/minecraft-roguelike/wiki/BlockSets) (optional) Decorative feature walls
 
 ## Base Theme
 
