@@ -7,7 +7,7 @@ All fields are optional
 * Object
   * "walls" : BlockFactory
   * "pillar" : BlockFactory
-  * "stair" : MetaBlock
+  * "stair" : MetaBlock (Stair block that supports standard minecraft stair BlockStates)
   * "floor" : BlockFactory
   * "door" : Door
   * "lightblock" : BlockFactory
