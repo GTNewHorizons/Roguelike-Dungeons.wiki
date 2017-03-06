@@ -15,6 +15,8 @@ All fields are optional
 
 ## BlockFactory
 
+A BlockFactory is an object similar to a brush in a paint program. It's used in structure generation to supply blocks to shapes. All BlockFactory types are defined recursively, in that they may contain one or more BlockFactories. The MetaBlock is the base BlockFactory type, and the only one which may not contain another BlockFactory.
+
 ### METABLOCK
 
 MetaBlocks are just blocks with metadata. All other BlockFactory objects are some kind of collection of MetaBlocks.
@@ -63,6 +65,7 @@ Diagonal stripes in a 3D plain.
 
 Horizontal stripes.
 
+#### Structure
 * Object
   * "type" : String ("LAYERS")
   * "data" : Array
@@ -72,6 +75,7 @@ Horizontal stripes.
 
 Veritcal columns of blocks based on x/z position. Will appear as checkers from the top down.
 
+#### Structure
 * Object
   * "type" : String ("COLUMNS")
   * "data" : Array
