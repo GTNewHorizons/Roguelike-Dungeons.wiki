@@ -9,7 +9,9 @@ The following is an outline to help understand the structure of dungeon settings
 * [Dungeon Settings](https://github.com/Greymerk/minecraft-roguelike/wiki/Dungeon-Settings)
   * [Loot Settings](https://github.com/Greymerk/minecraft-roguelike/wiki/Loot-Customisation)
   * [Level Settings](https://github.com/Greymerk/minecraft-roguelike/wiki/Level-Settings)
-    * [Themes and Blocks](https://github.com/Greymerk/minecraft-roguelike/wiki/Theme-and-Blocks)
+    * [Themes](https://github.com/Greymerk/minecraft-roguelike/wiki/Themes)
+      * [BlockSets](https://github.com/Greymerk/minecraft-roguelike/wiki/BlockSets)
+        * [BlockFactory](https://github.com/Greymerk/minecraft-roguelike/wiki/BlockFactory)
     * [Spawner Settings](https://github.com/Greymerk/minecraft-roguelike/wiki/Spawner-Settings)
  
 # External resources
