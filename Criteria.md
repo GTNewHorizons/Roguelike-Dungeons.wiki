@@ -5,12 +5,13 @@ All fields are optional. Adding no fields will permit the dungeon to spawn anywh
 ## Structure
 
 * Object
-  * "dimensionBL": Array - dimension blacklist
-    * int - Dimension ID
-  * "dimensionWL": Array - dimension whitelist
-    * int - Dimension ID
-  * "biomes": Array
-    * String - Biome Name
-  * "biomeTypes": Array
-    * String - Forge Biome Dictionary Name
-  * "weight": int - If multiple criteria are met, weight will determine the odds of each settings file being picked for generation at the time that a dungeon is spawned.
+  * "dimensionBL": Array of int
+    * Dimension blacklist by ID number
+  * "dimensionWL": Array of int
+    * Dimension whitelist by ID number
+  * "biomes": Array of String
+    * Biome Name
+  * "biomeTypes": Array of String - 
+    * Forge Biome Dictionary Name
+  * "weight": int
+    * If multiple criteria are met, weight will determine the odds of each settings file being picked for generation at the time that a dungeon is spawned.
