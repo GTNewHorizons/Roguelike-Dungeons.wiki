@@ -1,42 +1,59 @@
-## NBT compound
-
 nbt is often necessary when specifying modded item data. You may need to dig for this information using NBTEdit.
 
-### NBT Types
+## NBT Types
 END, BYTE, SHORT, INT, LONG, FLOAT, DOUBLE, BYTEARRAY, STRING, LIST, COMPOUND, INTARRAY
 
-### NBT Details
+## NBT Details
 
-* BYTE: Object
+### BYTE
+* Object
   * "type" : "BYTE"
   * "value" : int
-* SHORT: Object
+
+### SHORT
+* Object
   * "type" : "SHORT"
   * "value" : int
-* INT: Object
+
+### INT
+* Object
   * "type" : "INT"
   * "value" : int
-* LONG: Object
+
+### LONG
+* Object
   * "type" : "LONG"
   * "value" : int
-* FLOAT: Object
+
+### FLOAT
+* Object
   * "type" : "FLOAT"
   * "value" : double
-* DOUBLE: Object
+
+### DOUBLE
+* Object
   * "type" : "DOUBLE"
   * "value" : double
-* BYTEARRAY: Object
+
+### BYTEARRAY
+* Object
   * "type" : "BYTEARRAY"
   * "value" : Array
     * int
-* STRING: Object
+
+### STRING
+* Object
   * "type" : "STRING"
   * "value" : int
-* LIST: Object
+
+### LIST
+* Object
   * "type" : "LIST"
   * "value" : Object
     * "type : NBT (The type of NBT this list contains)
     * "value" : Array (Contains NBT type things)
+
+### INTARRAY
 * INTARRAY: Object
   * "type" : "INTARRAY"
   * "value" : Array
