@@ -40,7 +40,7 @@ The following explains what's included in these chest types by default
     * "min": int - min stack size
     * "max": int - max stack size
     * "ench" : int - level of random enchants (same mechanism as enchanting table)
-    * "nbt": Object - NBT compound
+    * "nbt": Object - (NBT)[https://github.com/Greymerk/minecraft-roguelike/wiki/NBT]
   * "weight": int - numeric weight for randomization
 
 ### Multiple
