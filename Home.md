@@ -2,7 +2,7 @@
 
 This is the wiki documentation for Roguelike Dungeons.
 
-# Dungeon Customisation
+# Dungeon Customization
 
 The following is an outline to help understand the structure of dungeon settings. It's best to approach the documentation from the top down.
 
