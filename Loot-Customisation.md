@@ -48,15 +48,3 @@ The following explains what's included in these chest types by default
   * "data" : Array
     * Object (Weighted Loot - Recursion)
   * "weight" : int - numeric weight for randomization
-
-
-
-## Demo Settings
-
-These settings are a total replacement of the default loot.
-* [loot-settings-demo.zip](https://github.com/Greymerk/minecraft-roguelike/files/60656/loot-settings-demo.zip)
-
-Note that without the override loot rules directive these loot rules will process on top of the defaults. This makes it easy to add a few things to the default loot pool.
-
-
-
