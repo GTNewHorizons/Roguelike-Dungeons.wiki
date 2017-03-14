@@ -20,7 +20,7 @@ Tower refers to the above-ground area of the dungeon, including the stairway (or
 * HOLE - A totally missing tower with a hole rather than stairs (unused)
 
 ## Example
-A quartz pyramids
+A quartz pyramid
 ```
 "tower" : {
 	"type" : "PYRAMID",
