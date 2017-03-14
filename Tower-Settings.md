@@ -22,14 +22,10 @@ Tower refers to the above-ground area of the dungeon, including the stairway (or
 ## Example
 Change all towers to quartz pyramids
 ```
-{
-	"name" : "mytower",
-	"criteria" : {},
-	"tower" : {
-		"type" : "PYRAMID",
-		"theme" : {
-			"base" : "QUARTZ"
-		}
+"tower" : {
+	"type" : "PYRAMID",
+	"theme" : {
+		"base" : "QUARTZ"
 	}
 }
 ```
