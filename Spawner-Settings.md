@@ -5,7 +5,7 @@ The level settings are defined for each level in a dungeon. The idea behind thes
 # Structure
 
 * Object
-  * "<SpawnerType>" : Array - key must be a valid SpawnerType enum constant
+  * "(SpawnerType)" : Array - key must be a valid SpawnerType enum constant
     * Object : (Spawnable)
 
 # SpawnerType
