@@ -24,57 +24,59 @@ The roguelike.cfg file is auto-generated the first time a chunk is loaded. it co
 
 ## Spawn Frequency Table
 
-Based on a python simulation of what would happen in a 300 chunk square area (4800 blocks) given different values for frequency.
+Based on a python simulation of how many dungeons would spawn in a 300 chunk square area (4800 blocks) given different values for frequency.
 
 This is also assuming that every biome can support the dungeons, which is not the case. So this number is higher than it would be in the actual game.
 
-1. 5666
-2. 2514
-3. 1117
-4. 675
-5. 342
-6. 246
-7. 199
-8. 136
-9. 143
-10. 100
-11. 69
-12. 69
-13. 41
-14. 60
-15. 37
-16. 46
-17. 33
-18. 29
-19. 22
-20. 17
-21. 18
-22. 17
-23. 23
-24. 18
-25. 16
-26. 15
-27. 12
-28. 13
-29. 10
-30. 12
-31. 8
-32. 4
-33. 11
-34. 9
-35. 8
-36. 9
-37. 8
-38. 3
-39. 12
-40. 5
-41. 3
-42. 2
-43. 4
-44. 12
-45. 8
-46. 1
-47. 2
-48. 3
-49. 2
-50. 2
+|Spawn Frequency Value|Dungeons generated|
+|:-|:-|
+|1| 5666|
+|2| 2514|
+|3| 1117|
+|4| 675|
+|5| 342|
+|6| 246|
+|7| 199|
+|8| 136|
+|9| 143|
+|10| 100|
+|11| 69|
+|12| 69|
+|13| 41|
+|14| 60|
+|15| 37|
+|16| 46|
+|17| 33|
+|18| 29|
+|19| 22|
+|20| 17|
+|21| 18|
+|22| 17|
+|23| 23|
+|24| 18|
+|25| 16|
+|26| 15|
+|27| 12|
+|28| 13|
+|29| 10|
+|30| 12|
+|31| 8|
+|32| 4|
+|33| 11|
+|34| 9|
+|35| 8|
+|36| 9|
+|37| 8|
+|38| 3|
+|39| 12|
+|40| 5|
+|41| 3|
+|42| 2|
+|43| 4|
+|44| 12|
+|45| 8|
+|46| 1|
+|47| 2|
+|48| 3|
+|49| 2|
+|50| 2|
